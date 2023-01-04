@@ -26,10 +26,10 @@
 • 支持回调或轮询的方式获取结果，结果获取请参考[ 录音文件识别结果查询](#获取识别结果)。  
 • 生成字幕场景 [生成字幕最佳实践]()。  
 • 签名方法参考 [公共参数](https://github.com/zmeet-ai/AI-Cloud/wiki/%E7%AD%BE%E5%90%8D)。  
-• 接口请求域名： asr.cloud.abpen.com 。
+• 接口请求域名： `asr.cloud.abpen.com` 。
 
 
-默认接口请求频率限制：20次/秒，最大识别队列为10个，如您有提高请求频率限制的需求，请[联系客服人员](https://abcpen.com/)进行咨询。
+默认接口请求频率限制：**20次/秒**，最大识别队列为**10**个，如您有提高请求频率限制的需求，请[联系客服人员](https://abcpen.com/)进行咨询。
 
 
 ### 创建识别任务
@@ -48,7 +48,7 @@
 | speakerNumber | int |否| 当开启人声分离的时候 此值表示最大分离人数 取值范围0-10
 | enableSummary | boolean | 否 | 开启识别结果的摘要提取, 需开通nlp 摘要提取服务
 | filterDirty   | boolean | 否 | 是否开启脏词过滤，开启后脏词会通过*方式替换
-| callBackUrl   | string | 否 | **暂未实现** 回调 URL，用户自行搭建的用于接收识别结果的服务URL。如果用户使用轮询方式获取识别结果，则无需提交该参数。回调格式&内容详见 [回调数据说明]()
+| callBackUrl   | string | 否 |  回调 URL，用户自行搭建的用于接收识别结果的服务URL。如果用户使用轮询方式获取识别结果，则无需提交该参数。回调格式&内容详见 [回调数据说明]()
 
 **输出参数**
 
@@ -222,7 +222,7 @@ Authorization: V1-HMAC-SHA256;Scope=cloud-test;Credential=test1;Signature=ca6b85
 | s| int | 开始时间 单位ms                                   |
 | e | int | 结束时间 单位ms                                   |
 | w | string | 识别结果文本                                      |
-| voice | string | 说话人区分标识 开通人声分离后 ,这里返回的对应声纹结果,注册对应声纹[声纹注册](https://github.com/zmeet-ai/AI-Cloud/blob/main/java/docs/VoiceId.md) |
+| voice | string | 说话人区分标识 开通人声分离后 ,这里返回的对应声纹结果,注册对应声纹[声纹注册](https://github.com/zmeet-ai/AI-Cloud/wiki/%E5%A3%B0%E7%BA%B9%E8%AF%86%E5%88%AB) |
 
 **请求示例**
 
