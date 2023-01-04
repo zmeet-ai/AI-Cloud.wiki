@@ -3,8 +3,8 @@
 ### 预备环境准备
 AbcPenCloud SDK 依赖java 环境来运行，最低支持到Java8  
 还需要为此配置[Maven](https://maven.apache.org/index.html)环境,
-Demo项目使用的[Gradle](https://gradle.org/)
-(查看Demo)[https://github.com/zmeet-ai/AI-Cloud/tree/main/java]
+Demo项目使用的[Gradle](https://gradle.org/)  
+[查看Demo](https://github.com/zmeet-ai/AI-Cloud/tree/main/java)
 ### 本地Demo
 #### 1. 新增maven 仓库
 如果您的应用使用了 Maven，则在 pom.xml 文件中加入以下代码即可：
