@@ -1,12 +1,12 @@
 
 ## Java SDK接入
-## 预备环境准备
+### 预备环境准备
 AbcPenCloud SDK 依赖java 环境来运行，最低支持到Java8  
 还需要为此配置[Maven](https://maven.apache.org/index.html)环境,
 Demo项目使用的[Gradle](https://gradle.org/)
-
-## 本地Demo
-### 1. 新增maven 仓库
+(查看Demo)[https://github.com/zmeet-ai/AI-Cloud/tree/main/java]
+### 本地Demo
+#### 1. 新增maven 仓库
 如果您的应用使用了 Maven，则在 pom.xml 文件中加入以下代码即可：
 
 ```xml
@@ -26,7 +26,7 @@ Demo项目使用的[Gradle](https://gradle.org/)
 ...
 </repositories>
 ```
-### 2. 添加Maven引用
+#### 2. 添加Maven引用
 ```maven
 
 <dependency>
@@ -37,7 +37,7 @@ Demo项目使用的[Gradle](https://gradle.org/)
 
 ```
 
-### 3. 初始化AbcPenAiClient
+#### 3. 初始化AbcPenAiClient
 
 ```java
 AbcPenAiClient abcPenAiClient = new AbcPenAiClient(APP_ID, APP_SECRETE);
@@ -47,7 +47,7 @@ AbcPenAiClient abcPenAiClient = new AbcPenAiClient(APP_ID, APP_SECRETE);
 
 
 
-### 使用ASR服务
+#### 使用ASR服务
 
 ```java
 //获取AsrService
@@ -106,7 +106,7 @@ String createRecognizeTask(AsrRequest asrRequest) throws AbcPenClientException;
  */
 void release();
 ```
-#### AsrResult说明
+##### AsrResult说明
 
 | 字段名称 | 类型 |说明 | 示例 |
 | --- | --- |   --- |  --- | 
