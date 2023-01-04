@@ -1,10 +1,6 @@
 # Api文档
 
-# SDK使用
-SDK                  | 描述           |
-| ----------------------|--------------|
-[Java](https://github.com/zmeet-ai/AI-Cloud/tree/main/java/demo)| Java Maven引用 |
-[Spring](https://github.com/zmeet-ai/AI-Cloud/tree/main/java/spring-demo)| Maven引用             |
+
 # Api概览
 
 ## 录音文件和视频识别相关接口
@@ -40,7 +36,7 @@ SDK                  | 描述           |
 
 **接口请求路径**:   `/asr/v1/recognize/media` 。  
 **请求方式**: `Post`
-#### 输入参数
+**输入参数**
 
 | 字段名称 | 类型 | 必须 | 说明 | 示例 |
 | --- | --- | --- |  --- |  --- | 
@@ -54,7 +50,7 @@ SDK                  | 描述           |
 | filterDirty   | boolean | 否 | 是否开启脏词过滤，开启后脏词会通过*方式替换
 | callBackUrl   | string | 否 | **暂未实现** 回调 URL，用户自行搭建的用于接收识别结果的服务URL。如果用户使用轮询方式获取识别结果，则无需提交该参数。回调格式&内容详见 [回调数据说明]()
 
-#### 输出参数
+**输出参数**
 
 **请求示例通过语音Url来调用接口**
 ```
@@ -130,7 +126,8 @@ Authorization: V1-HMAC-SHA256;Scope=asr;Credential=test1;Signature=7d894a3a3aa1e
 
 **请求方式**: `Get`
 
-#### 输入参数
+**输入参数**  
+
 | 字段名称 | 类型 | 必须 | 说明 | 示例 |
 | --- | --- | --- |  --- |  --- | 
 | taskId | string | 否 | 通过创建任务的返回的taskId 查询识别状态 |
@@ -138,7 +135,8 @@ Authorization: V1-HMAC-SHA256;Scope=asr;Credential=test1;Signature=7d894a3a3aa1e
 
 以上`taskId` 和 `targetId` 必须传递其中一个
 
-#### 输出参数
+**输出参数**  
+
 | 字段名称 | 类型 |  说明 | 示例 |
 | --- | --- | --- |  --- 
 | taskId | string | 任务id |
@@ -192,7 +190,7 @@ Authorization: V1-HMAC-SHA256;Scope=cloud-test;Credential=test1;Signature=ca6b85
 **请求方式**: `Get`
 
 
-#### 输入参数
+**输入参数**
 
 | 字段名称 | 类型 | 必须 | 说明 | 示例 |
 | --- | --- | --- |  --- |  --- | 
@@ -201,7 +199,7 @@ Authorization: V1-HMAC-SHA256;Scope=cloud-test;Credential=test1;Signature=ca6b85
 
 以上`taskId` 和 `targetId` 必须传递其中一个
 
-#### 输出参数
+**输出参数**
 
 | 字段名称 | 类型 |说明 | 示例 |
 | --- | --- |   --- |  --- | 
@@ -296,7 +294,8 @@ Authorization: V1-HMAC-SHA256;Scope=cloud-test;Credential=test1;Signature=ca6b85
 
 **请求方式**: `Get`
 
-#### 输入参数
+**输入参数**  
+
 
 无
 
@@ -345,7 +344,8 @@ Authorization: V1-HMAC-SHA256;Scope=cloud-test;Credential=test1;Signature=ca6b85
 **请求方式**: `Post`
 
 
-#### 输入参数
+**输入参数**  
+
 
 | 字段名称 | 类型 | 必须 | 说明 | 示例 |
 | --- | --- | --- |  --- |  --- | 
